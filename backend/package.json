@@ -1,0 +1,24 @@
+{
+  "name": "nodejs_refinement",
+  "version": "1.0.0",
+  "description": "a beginner-friendly backend project",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/repos"
+  },
+  "license": "ISC",
+  "author": "Steffi Antony",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.5.0",
+    "nodemon": "^3.1.14"
+  }
+}
